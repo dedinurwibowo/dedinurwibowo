@@ -2,21 +2,21 @@
 
 **Mobile & Backend Engineer** — Flutter · Laravel · Go
 
-Tangerang Selatan, Indonesia
+Tangerang Selatan, Banten, Indonesia
 
 ---
 
 I build and own production systems in regulated consumer finance — software that stays live for years and cannot afford to break.
 
-For the past five years I have been the sole author and long-term owner of a Flutter field-sales application and the Laravel API behind it, both continuously in production for over three years. Owning both tiers taught me more about API contract design than any single-tier role would have.
+I have worked in Flutter for five years. For the last three and a half of those I have been the sole author and long-term owner of a field-sales application and the Laravel API behind it, across 23 releases. Owning both tiers taught me more about API contract design than any single-tier role would have.
 
-More recently my work has shifted from delivery to modernisation: leading the migration of a legacy integration tier from procedural PHP, through CodeIgniter and Laravel, onto Go — incrementally, while the system stayed in service.
+More recently my work has shifted from delivery to modernization: leading the migration of a legacy integration tier from procedural PHP, through CodeIgniter and Laravel, onto Go — incrementally, while the system stayed in service.
 
 ---
 
 ### What I work with
 
-| | |
+| Area | Stack |
 |---|---|
 | **Mobile** | Flutter, Dart, Riverpod, BLoC, Freezed, Drift |
 | **Backend** | Go, Laravel, CodeIgniter, FastAPI, Flask |
@@ -30,15 +30,15 @@ More recently my work has shifted from delivery to modernisation: leading the mi
 
 ### A note on this profile
 
-Most of what I have built lives in private repositories — employer systems in financial services, and client work under agreement. What is public here is deliberately limited: architecture write-ups, technical notes, and projects I own outright.
+Most of what I have built lives in private repositories — employer systems in financial services, and client work under agreement. What is public here is deliberately limited.
 
-If you are evaluating my work and need more depth than this profile shows, the write-ups below describe real systems in terms of design decisions and trade-offs rather than source code. I am happy to go deeper in conversation.
+If you are evaluating my work and need more depth than this profile shows, I am happy to walk through the systems I have built in terms of design decisions and trade-offs. Reach me on LinkedIn.
 
 ---
 
 ### Currently
 
-Writing up the architecture and migration decisions behind a legacy modernisation programme, and building out testing and CI practice on the services I own.
+Writing up the architecture and migration decisions behind a legacy modernization programme, and building out testing and CI practice on the services I own.
 
 ---
 
